@@ -8,6 +8,10 @@ mt [-v]  [-f device] [--file=device] [--rsh-command=command] [--version] operati
 OPTION:
     -f,--f=device
 DESCRIPTION : 
-      use device as file name of tape drive to operate on       
+      use device as file name of tape drive to operate on .To use a tape drive on another machine ,use a file name that starts with hostname.The hostname can be preceded by a user name and an @ to access remote tape drive as that user.
+OPTION: 
+     --rsh-command=command 
+DESCRIPTION: 
+        notifies mt that it should use command to communicate with remote device instead of /usr/bin/ssh or /usr/bin/rsh      
 
 ![](https://github.com/poojamkurugod/unix-and-shell-programming-16CS33/blob/master/Screenshot%20from%202018-09-17%2018-49-19.png)
